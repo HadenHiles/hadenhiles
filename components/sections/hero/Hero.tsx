@@ -234,7 +234,7 @@ export function Hero() {
         >
           {/* Eyebrow */}
           <p className="font-mono text-sm text-accent mb-6 tracking-wide">
-            senior software engineer · product, mobile & full-stack
+            product engineer · product, mobile & full-stack
           </p>
 
           {/* Headline */}

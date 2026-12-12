@@ -238,7 +238,7 @@ export function handleCommand(cmd: string, ctx: CommandContext) {
 
     // ── whoami ────────────────────────────────────────────────────────────────
     case lower === "whoami":
-      appendHistory(out("haden hiles, senior software engineer."));
+      appendHistory(out("haden hiles, product engineer at livebarn."));
       appendHistory(out("product, mobile and full-stack engineer who designs from the user down"));
       appendHistory(out("and builds the system to match."));
       break;

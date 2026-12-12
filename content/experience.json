@@ -2,7 +2,7 @@
   {
     "version": "v5.0",
     "title": "Product Engineering",
-    "tui": "v5.0 · 2026-Present · LiveBarn (Product Engineer) + How To Hockey (contract) - TypeScript, React, CSS and product discovery.",
+    "tui": "v5.0 · 2026-Present · LiveBarn (Product Engineer) + How To Hockey - TypeScript, React, CSS and product discovery.",
     "dateRange": "Dec 7, 2026 - Present",
     "role": "Product Engineer",
     "companies": [
@@ -34,7 +34,7 @@
     "title": "Product, Mobile & Full-Stack Engineering",
     "tui": "v4.0 · 2019-2026 · How To Hockey (Lead) + BugsLife - product discovery, Flutter, Firebase, CI/CD and long-term operation.",
     "dateRange": "Oct 2019 - Dec 2026",
-    "role": "Lead Software Engineer (Contract from Dec 2026)",
+    "role": "Lead Software Engineer",
     "companies": [
       "How To Hockey",
       "BugsLife Solutions"

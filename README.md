@@ -1,6 +1,6 @@
-[![Haden Hiles — Senior Software Engineer](./public/images/banner.png)](https://portfolio.hadenhiles.com)
+[![Haden Hiles — Product Engineer at LiveBarn](./public/images/banner.png)](https://portfolio.hadenhiles.com)
 
-# Senior Software Engineer | Product, Mobile & Full-Stack
+# Product Engineer at LiveBarn | Product, Mobile & Full-Stack
 
 I’m a senior software engineer with 10+ years of experience turning loosely defined product and business needs into production mobile applications, web platforms, and integrations.
 
@@ -68,7 +68,8 @@ A Flutter-based lyric and chord practice app built around tempo control, section
 
 ## Experience
 
-- **Lead Software Engineer, How To Hockey** — October 2019–Present
+- **Product Engineer, LiveBarn** — December 2026–Present
+- **Lead Software Engineer, How To Hockey** — October 2019–December 2026
 - **Independent Software Consultant, BugsLife Solutions** — September 2015–July 2025
 - **Web Specialist, Marketing, Georgian College** — September 2018–September 2019
 - **Programmer & Integration Development Manager, LinkGreen** — August 2017–December 2017

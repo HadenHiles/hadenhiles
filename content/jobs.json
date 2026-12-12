@@ -32,11 +32,11 @@
     "coverImage": "/images/how-to-hockey.jpg",
     "coverImagePosition": "0% 60%",
     "coverImageHeight": 400,
-    "role": "Lead Software Engineer (Contract since Dec 2026)",
-    "dateRange": "Oct 2019 - Present",
+    "role": "Lead Software Engineer",
+    "dateRange": "Oct 2019 - Dec 2026",
     "startYear": 2019,
-    "endYear": null,
-    "current": true,
+    "endYear": 2026,
+    "current": false,
     "primarySkills": [
       "Software Architecture & System Design",
       "GitHub Actions CI/CD",
@@ -71,7 +71,7 @@
       "The Pond — WordPress membership platform with LearnDash, MemberPress, and Firebase Auth",
       "Quarantine Camp — Social media/community site for hockey players to train during covid. Utilized OSSN (Open Source Social Network) and built custom WordPress oauth for existing users"
     ],
-    "tui": "How To Hockey · Oct 2019-Present · Lead Software Engineer (contract since Dec 2026) · Product, mobile & full-stack engineering"
+    "tui": "How To Hockey · Oct 2019-Dec 2026 · Lead Software Engineer · Product, mobile & full-stack engineering"
   },
   {
     "slug": "bugslife-solutions",
