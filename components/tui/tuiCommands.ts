@@ -239,7 +239,8 @@ export function handleCommand(cmd: string, ctx: CommandContext) {
     // ── whoami ────────────────────────────────────────────────────────────────
     case lower === "whoami":
       appendHistory(out("haden hiles, product engineer at livebarn."));
-      appendHistory(out("product, mobile and full-stack engineer who designs from the user down"));
+      appendHistory(out("product engineer at livebarn. product, mobile and full-stack"));
+      appendHistory(out("engineer who designs from the user down"));
       appendHistory(out("and builds the system to match."));
       break;
 
@@ -734,7 +735,7 @@ export function handleCommand(cmd: string, ctx: CommandContext) {
     case lower === "cat /etc/passwd":
       appendHistory(out("root:x:0:0:root:/root:/bin/bash"));
       appendHistory(out("visitor:x:1000:1000:Portfolio Visitor:/home/visitor:/bin/hadenshell"));
-      appendHistory(out("haden:x:1001:1001:Haden Hiles,Software Engineer:/home/haden:/bin/zsh"));
+      appendHistory(out("haden:x:1001:1001:Haden Hiles,Product Engineer:/home/haden:/bin/zsh"));
       break;
 
     case lower === "cat /etc/hostname" || lower === "cat /proc/version":

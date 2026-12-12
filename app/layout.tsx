@@ -16,8 +16,14 @@ const geistMono = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "Haden Hiles",
-  description: "Software engineer building UX-first Flutter, Firebase, web, and full-stack products used by real communities.",
+  title: "Haden Hiles | Product Engineer at LiveBarn",
+  description: "Product engineer at LiveBarn building UX-first web, mobile, and full-stack products with TypeScript, React, Flutter, and Firebase for real communities.",
+  openGraph: {
+    title: "Haden Hiles | Product Engineer at LiveBarn",
+    description: "Product engineer at LiveBarn building UX-first web, mobile, and full-stack products with TypeScript, React, Flutter, and Firebase for real communities.",
+    url: "https://portfolio.hadenhiles.com",
+    type: "website",
+  },
   icons: {
     icon: [
       { url: "/images/favicon/favicon.ico" },
