@@ -9,21 +9,18 @@
     "endYear": null,
     "current": true,
     "primarySkills": [
-      "TypeScript",
-      "React",
-      "CSS",
       "Product Discovery",
       "Customer Research",
       "Product Analytics",
       "UX / UI Design"
     ],
-    "summary": "Product Engineer on a remote team building LiveBarn's web experience for hockey and amateur sports. Hands-on web development in TypeScript, React and CSS, alongside customer research, product analytics and feature design.",
+    "summary": "Product Engineer at LiveBarn, working on the product from discovery through release: understanding customer problems, shaping the solution, and building it.",
     "highlights": [
-      "Build and maintain production web features using TypeScript, React and CSS",
-      "Work with customers and usage data to understand problems and turn them into clear requirements, designs and scoped work",
-      "Collaborate with engineering and QA through code review, testing and release"
+      "Work with customers and usage data to understand problems and opportunities",
+      "Turn customer needs and business goals into clear requirements, designs and scoped work",
+      "Build features and work with engineering and QA through code review, testing and release"
     ],
-    "tui": "LiveBarn · Dec 2026-Present · Product Engineer · TypeScript, React, CSS & product discovery"
+    "tui": "LiveBarn · Dec 2026-Present · Product Engineer · Product discovery, design & delivery"
   },
   {
     "slug": "how-to-hockey",

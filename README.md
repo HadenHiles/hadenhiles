@@ -2,7 +2,7 @@
 
 # Product Engineer at LiveBarn | Product, Mobile & Full-Stack
 
-I’m a product engineer at LiveBarn with 10+ years of experience building production web and mobile applications and integrations, turning loosely defined product and business needs into software people use. Currently building web features with TypeScript, React, and CSS alongside customer research, product analytics, and feature design.
+I’m a product engineer at LiveBarn with 10+ years of experience turning loosely defined product and business needs into production mobile applications, web platforms, and integrations.
 
 I own delivery from discovery and architecture through implementation, deployment, measurement, and long-term operation. My work combines hands-on engineering with product judgement and UX expertise: define the right problem, make the complex feel simple, ship reliably, and improve based on real-world results.
 

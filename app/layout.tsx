@@ -17,10 +17,10 @@ const geistMono = localFont({
 
 export const metadata: Metadata = {
   title: "Haden Hiles | Product Engineer at LiveBarn",
-  description: "Product engineer at LiveBarn building UX-first web, mobile, and full-stack products with TypeScript, React, Flutter, and Firebase for real communities.",
+  description: "Product engineer at LiveBarn building UX-first products across web and mobile, from discovery through release.",
   openGraph: {
     title: "Haden Hiles | Product Engineer at LiveBarn",
-    description: "Product engineer at LiveBarn building UX-first web, mobile, and full-stack products with TypeScript, React, Flutter, and Firebase for real communities.",
+    description: "Product engineer at LiveBarn building UX-first products across web and mobile, from discovery through release.",
     url: "https://portfolio.hadenhiles.com",
     type: "website",
   },

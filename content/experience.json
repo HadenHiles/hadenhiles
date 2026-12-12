@@ -2,7 +2,7 @@
   {
     "version": "v5.0",
     "title": "Product Engineering",
-    "tui": "v5.0 · 2026-Present · LiveBarn (Product Engineer) + How To Hockey - TypeScript, React, CSS and product discovery.",
+    "tui": "v5.0 · 2026-Present · LiveBarn (Product Engineer) + How To Hockey - product discovery, design and delivery.",
     "dateRange": "Dec 7, 2026 - Present",
     "role": "Product Engineer",
     "companies": [
@@ -15,18 +15,16 @@
     ],
     "coverImage": "/images/how-to-hockey.jpg",
     "primarySkills": [
-      "TypeScript",
-      "React",
-      "CSS",
       "Product Discovery",
       "Customer Research",
-      "Product Analytics"
+      "Product Analytics",
+      "UX / UI Design"
     ],
-    "summary": "Product Engineer at LiveBarn, building production web features in TypeScript, React and CSS while contributing to customer research, product analytics and feature design.",
+    "summary": "Product Engineer at LiveBarn, working on the product from discovery through release: understanding customer problems, shaping the solution, and building it.",
     "highlights": [
-      "Build and maintain production web features using TypeScript, React and CSS",
+      "Work with customers and usage data to understand problems and opportunities",
       "Turn customer needs and business goals into clear requirements, designs and scoped work",
-      "Work with engineering and QA through code review, testing and release"
+      "Build features and work with engineering and QA through code review, testing and release"
     ]
   },
   {
