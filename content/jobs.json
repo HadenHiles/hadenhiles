@@ -9,6 +9,7 @@
     "endYear": null,
     "current": true,
     "primarySkills": [
+      "Hands-on Engineering",
       "Product Discovery",
       "Customer Research",
       "Product Analytics",
@@ -16,11 +17,12 @@
     ],
     "summary": "I get to know how people use the product today, help decide what to improve, and build those improvements with the team.",
     "highlights": [
+      "Hands-on engineering: build and maintain production features, contributing across web and native platforms",
       "Talk to customers and analyze product usage to understand problems and opportunities",
       "Turn customer needs and business goals into clear requirements, designs and scoped work",
-      "Build improvements with engineering and QA through code review, testing and release, then use feedback and usage data to keep improving them"
+      "Work with engineering and QA through code review, testing and release, then use feedback and usage data to keep improving what ships"
     ],
-    "tui": "LiveBarn · Dec 2026-Present · Product Engineer · Product discovery, design & delivery"
+    "tui": "LiveBarn · Dec 2026-Present · Product Engineer · Hands-on engineering, product discovery & delivery"
   },
   {
     "slug": "how-to-hockey",
