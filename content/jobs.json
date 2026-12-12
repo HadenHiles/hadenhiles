@@ -1,12 +1,38 @@
 [
   {
+    "slug": "livebarn",
+    "company": "LiveBarn",
+    "companyLogo": "/images/livebarn-logo.png",
+    "role": "Product Engineer",
+    "dateRange": "Dec 7, 2026 - Present",
+    "startYear": 2026,
+    "endYear": null,
+    "current": true,
+    "primarySkills": [
+      "TypeScript",
+      "React",
+      "CSS",
+      "Product Discovery",
+      "Customer Research",
+      "Product Analytics",
+      "UX / UI Design"
+    ],
+    "summary": "Product Engineer on a remote team building LiveBarn's web experience for hockey and amateur sports. Hands-on web development in TypeScript, React and CSS, alongside customer research, product analytics and feature design.",
+    "highlights": [
+      "Build and maintain production web features using TypeScript, React and CSS",
+      "Work with customers and usage data to understand problems and turn them into clear requirements, designs and scoped work",
+      "Collaborate with engineering and QA through code review, testing and release"
+    ],
+    "tui": "LiveBarn · Dec 2026-Present · Product Engineer · TypeScript, React, CSS & product discovery"
+  },
+  {
     "slug": "how-to-hockey",
     "company": "How To Hockey",
     "companyLogo": "/images/how-to-hockey-logo.png",
     "coverImage": "/images/how-to-hockey.jpg",
     "coverImagePosition": "0% 60%",
     "coverImageHeight": 400,
-    "role": "Lead Software Engineer",
+    "role": "Lead Software Engineer (Contract since Dec 2026)",
     "dateRange": "Oct 2019 - Present",
     "startYear": 2019,
     "endYear": null,
@@ -45,7 +71,7 @@
       "The Pond — WordPress membership platform with LearnDash, MemberPress, and Firebase Auth",
       "Quarantine Camp — Social media/community site for hockey players to train during covid. Utilized OSSN (Open Source Social Network) and built custom WordPress oauth for existing users"
     ],
-    "tui": "How To Hockey · Oct 2019-Present · Lead Software Engineer · Product, mobile & full-stack engineering"
+    "tui": "How To Hockey · Oct 2019-Present · Lead Software Engineer (contract since Dec 2026) · Product, mobile & full-stack engineering"
   },
   {
     "slug": "bugslife-solutions",

@@ -1,10 +1,40 @@
 [
   {
+    "version": "v5.0",
+    "title": "Product Engineering",
+    "tui": "LiveBarn · 2026-Present · Product Engineer + How To Hockey (contract) - TypeScript, React, CSS and product discovery.",
+    "dateRange": "Dec 7, 2026 - Present",
+    "role": "Product Engineer",
+    "companies": [
+      "LiveBarn",
+      "How To Hockey"
+    ],
+    "companyLogos": [
+      "/images/livebarn-logo.png",
+      "/images/how-to-hockey-logo.png"
+    ],
+    "coverImage": "/images/how-to-hockey.jpg",
+    "primarySkills": [
+      "TypeScript",
+      "React",
+      "CSS",
+      "Product Discovery",
+      "Customer Research",
+      "Product Analytics"
+    ],
+    "summary": "Product Engineer at LiveBarn, building production web features in TypeScript, React and CSS while contributing to customer research, product analytics and feature design.",
+    "highlights": [
+      "Build and maintain production web features using TypeScript, React and CSS",
+      "Turn customer needs and business goals into clear requirements, designs and scoped work",
+      "Work with engineering and QA through code review, testing and release"
+    ]
+  },
+  {
     "version": "v4.0",
     "title": "Product, Mobile & Full-Stack Engineering",
-    "tui": "v4.0 · 2019-Present · How To Hockey (Lead) + BugsLife - product discovery, Flutter, Firebase, CI/CD and long-term operation.",
-    "dateRange": "Oct 2019 - Present",
-    "role": "Lead Software Engineer",
+    "tui": "v4.0 · 2019-2026 · How To Hockey (Lead) + BugsLife - product discovery, Flutter, Firebase, CI/CD and long-term operation.",
+    "dateRange": "Oct 2019 - Dec 2026",
+    "role": "Lead Software Engineer (Contract from Dec 2026)",
     "companies": [
       "How To Hockey",
       "BugsLife Solutions"
